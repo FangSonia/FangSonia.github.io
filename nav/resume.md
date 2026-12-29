@@ -1,0 +1,27 @@
+---
+layout: resume
+title: Resume
+permalink: /resume/
+description: >
+  Hi, I'm Simon Zeng, a developer of iOS from China.
+hide_description: true
+sidebar: true
+order: 5
+left_column:
+ - work
+ - education
+ - projects
+ - publications
+ - references
+right_column:
+ - awards
+ - volunteer
+ - languages
+ - skills
+ - interests
+no_language_icons: false
+no_skill_icons: false
+buttons:
+  print: false
+  json: /assets/resume.json
+---

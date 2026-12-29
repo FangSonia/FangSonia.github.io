@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "name": "Sonia Blog · 旧版",
+  "description": "FangSonia 旧版 Jekyll 作品集，保留项目展示、博客、标签索引和简历页面。",
+  "kind": "Web 应用",
+  "status": "已归档",
+  "version": "",
+  "formats": [
+    "历史静态网站"
+  ],
+  "tech": [
+    "Jekyll",
+    "JavaScript"
+  ],
+  "progress": "归档的 _site 下有 20 个 HTML 文件，首页为 Portfolio | FangSonia。历史域名仅作参考。",
+  "local": [
+    "http://127.0.0.1:4447/"
+  ],
+  "remote": [],
+  "repo": "https://github.com/FangSonia/fangsonia.github.io",
+  "reference": [
+    "https://fangsonia.github.io/"
+  ],
+  "run": "在 AllSites 点击「启动并打开」，或双击「启动本地网站.command」预览 _site，默认使用 4447 端口，无需重新构建。",
+  "scripts": [
+    "启动本地网站.command"
+  ],
+  "coverImage": "allsites-cover.jpg",
+  "coverType": "screenshot"
+}
